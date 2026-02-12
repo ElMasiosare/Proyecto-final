@@ -4,37 +4,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tienda</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" class="">
 </head>
 <body>
-    <header>
-        <section>
-            <h1>El Tunel</h1>
-            <input class="cuadro" type="search" none:="" id="">
-            <button> <img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/search-more.png" alt="search-more"/> </button>
+    <header class="encabezado">
+        <div class="encabezado_arriba">
             <div>
+            <h1 class="logo-1">El Tunel</h1>
+            </div>
+            <div class="buscar">
+                <form class=" buscar">
+                   <input class="cuadro" type="search" none:="" id="">
+                   <button> <img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/search-more.png" alt="search-more"/> </button>
+                </form>
+            </div>
+            <div class="acciones de_usuario">
                 <a href="#"><img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/test-account.png" alt="test-account"/></a>
                 <spam class="cuenta">5</spam>
                 <a href="#"><img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/hand-drawn-heart.png" alt="hand-drawn-heart"/></a>
                 <spam class="cuenta">3</spam>
                 <a href="#"><img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/shopaholic.png" alt="shopaholic"/></a>
             </div>
-        </section>
-        <nav>
+    <div class="encabezado-menu">    
+        <nav class="navegador">
             <ul>
-                <li><a href="#">Inicio</a></li>
-                <li><a href="#">Libros</a></li>
-                <li><a href="#">Lo mas leido</a></li>
-                <li><a href="#">Accesorios</a></li>
-                <li><a href="#">Sucursal</a></li>
+                <li class="nav_item"><a href="#">Inicio</a></li>
+                <li class="nav_item"><a href="#">Libros</a></li>
+                <li class="nav_item"><a href="#">Lo mas leido</a></li>
+                <li class="nav_item"><a href="#">Accesorios</a></li>
+                <li class="nav_item"><a href="#">Sucursal</a></li>
             </ul>
-            
-        </nav>
+         </nav>
+    </div>    
     </header>
     <section>
-        <div class="portada" id="portada">
+        
             <img src="imagenes/Portada.jpg" alt="" width="30%" class="postada-tunel">
-        </div>
+        
         <div class="portada-contenido">
             <h2 class="portada-titulo"> Creando nuevos mundo, historias y recuerdos </h2>
             <p class="portada-txt"> <i> vivir consiste en construir futuros recuerdos</i></p>
@@ -193,9 +199,38 @@
             <br>
             <div>
                 <img src="" alt="email">
-                <a href="malito.elcorreoquequieras"></a>
+                <a href="malito.elcorreoquequieras@email.com" class="email-to">
+                    eltunel.libros@gmail.com</a>
+            </div>
+            <div class="redes_sociales">
+                <a href="https://www.facebook.com/" target="_blank"><img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/facebook.png" alt="facebook" class="img_redes"/></a>
+                <a href="https://x.com/" target="_blank"><img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/twitterx--v2.png" alt="twitterx--v2" class="img_redes"/></a>
+                <a href="https://www.instagram.com/" target="_blank"><img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/instagram-circle.png" alt="instagram-circle"class="img_redes"/></a>
+                <a href="https://www.youtube.com/" target="_blank"><img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/youtube-play.png" alt="youtube-play"class="img_redes"/></a>
+                
+            </div>
+            <div class="footer_section">
+                <h2 class="footer_title">Informacion</h2>
+                <a href="" class="footer_link">Inicio</a>
+                <a href="" class="footer_link">Acerca de El Tunel </a>
+                <a href="" class="footer_link">Tarjeta de cliente frcuente</a>
+                <a href="" class="footer_link">Ventas por mayoreo</a>
+                <a href="" class="footer_link">Facturacion</a>
+                <a href="" class="footer_link">Contactanos</a>
+                <a href="" class="footer_link">Aviso de privacidad</a>
+                <a href="" class="footer_link">Terminos y condiciones</a>
+            </div>
+            <div class="footer_section">
+                <h2 class="footer_title">Suscribete</h2>
+                <p class="footer_txt">Registrate para recibir noticias de promociones. eventos
+                    y actualizaciones</p>
+            </div>
+            <div class="footer_suscripcion">
+                <input type="email" class="footer_input" placeholder="Ingresa tu email"/>
+                <input type="submit" class="Suscripcion_enviar"/>
             </div>
         </div>
+        <p class="copy "> 2024 © <b>El Tunel.</b> todos los derechos recervados.| Diseñado por <span><strong>Escuela de Codigo ADIP</strong></span></p>
     </footer>
 </body>
 </html>
